@@ -31,7 +31,7 @@ Privacy and Support pages list **kushagrasinha2002@gmail.com**.
 ## Product facts (keep ASC aligned)
 
 - App: Girano · bundle `app.girano.Girano`
-- v1 store cut: iPhone only (no CarPlay)
+- v1 store cut: iPhone only
 - Precise Location + Motion only during user-started recording
 - Always location = continue a user-started drive when locked (not always-on tracking)
 - On-device SwiftData; no account / IAP / analytics SDKs in the audited cut
