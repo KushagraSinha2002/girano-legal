@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support — Girano</title>
+  <meta name="description" content="Support for Girano, an iPhone drive recorder. How to get help and what the app does." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Support</h1>
+    <p class="meta">Girano · iPhone drive recorder</p>
+    <p class="meta">Bundle ID <code>app.girano.Girano</code></p>
+  </header>
+
+  <main>
+    <div class="card">
+      <p>
+        Girano records drives you start on iPhone, keeps session data on device,
+        and helps you review routes and share cards. The current App Store cut is
+        <strong>phone-only</strong> — no CarPlay in the store binary.
+      </p>
+    </div>
+
+    <h2>How to reach us</h2>
+    <p>
+      <!-- TODO: Kushagra — replace placeholder with a real inbox (support@… or GitHub noreply) before App Store submit. -->
+      Email:
+      <a href="mailto:support@girano.app">support@girano.app</a>
+      (placeholder — edit this address in
+      <code>support.html</code> and
+      <code>privacy.html</code> in the public
+      <code>girano-legal</code> repo before submit).
+    </p>
+    <p>
+      Include your iOS version, device model, and a short description of what
+      happened. Screenshots help for recording or permission issues.
+    </p>
+
+    <h2>What Girano does</h2>
+    <ul>
+      <li>Start, pause, and finish drive recordings on iPhone</li>
+      <li>Use Precise Location and Motion only while a drive you started is recording</li>
+      <li>Continue an active recording when the phone is locked (with Always location, when granted)</li>
+      <li>Store drives on device (SwiftData) for Feed, Garage, and Share</li>
+      <li>No account, no in-app purchases</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li>
+        <strong>Location (When In Use / Always)</strong> — route, speed, and distance
+        during recording; Always is for continuing a user-started drive while locked,
+        not always-on tracking.
+      </li>
+      <li>
+        <strong>Motion</strong> — cornering G-force and smoothness during recording.
+      </li>
+    </ul>
+    <p>
+      You can change these anytime in iOS Settings → Girano. See the
+      <a href="privacy.html">Privacy Policy</a> for full detail.
+    </p>
+
+    <h2>Common help</h2>
+    <ul>
+      <li>
+        <strong>Recording stops when locked</strong> — grant Location access (Always
+        if prompted) and keep the drive in Recording (not Paused).
+      </li>
+      <li>
+        <strong>No GPS / flat route</strong> — confirm Location is allowed for Girano
+        and that you are outdoors with a clear sky view when testing.
+      </li>
+      <li>
+        <strong>Delete data</strong> — remove individual drives in the app, or delete
+        the app to clear on-device storage under your control.
+      </li>
+    </ul>
+
+    <h2>App Store / TestFlight</h2>
+    <p>
+      For review builds: Girano is an iPhone drive recorder. Location and motion run
+      only after you start a drive. There is no account and no CarPlay in the v1 store
+      cut. Privacy details:
+      <a href="privacy.html">Privacy Policy</a>.
+    </p>
+
+    <nav class="links" aria-label="Legal pages">
+      <a href="index.html">Legal home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </main>
+
+  <footer>
+    <p>© Girano. Support URL for App Store Connect listing use.</p>
+  </footer>
+</body>
+</html>
