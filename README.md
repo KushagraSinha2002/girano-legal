@@ -24,9 +24,9 @@ The main app repo ([KushagraSinha2002/Girano](https://github.com/KushagraSinha20
 | Privacy Policy URL | https://kushagrasinha2002.github.io/girano-legal/privacy.html |
 | Support URL | https://kushagrasinha2002.github.io/girano-legal/support.html |
 
-## Contact placeholder
+## Contact
 
-Both HTML files use `support@girano.app` with a `TODO: Kushagra` comment. Replace with a real inbox before App Store submit (edit `privacy.html` and `support.html`).
+Privacy and Support pages list **kushagrasinha2002@gmail.com**.
 
 ## Product facts (keep ASC aligned)
 
